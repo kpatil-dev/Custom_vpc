@@ -22,3 +22,7 @@ override.tf.json
 # Sensitive SSH private keys
 *.pem
 *.key
+# SSH private keys
+projectkey
+*.pem
+*.key
